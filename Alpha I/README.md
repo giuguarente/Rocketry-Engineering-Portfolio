@@ -27,10 +27,10 @@ The firmware requests sensor updates at 10 Hz and sends packets at a nominal 20 
 | Folder | Contents |
 | --- | --- |
 | [Firmware](./Firmware/) | Arduino sketches for the flight computer and ground receiver |
-| [Ground Station](./Ground_Station/) | Python interface, dependencies and setup instructions |
+| [Ground Station](./Ground%20Station/) | Python interface, dependencies and setup instructions |
 | [CAD](./CAD/) | Mechanical design and avionics assembly |
 | [Simulations](./Simulations/) | OpenRocket model and Monte Carlo analysis |
-| [Flight Data](./Flight_Data/) | Records from the launch |
+| [Flight Data](./Flight%20Data/) | Records from the launch |
 | [Images](./Images/) | Photos and project visuals |
 
 To explore the interface without the receiver, follow the [ground station setup instructions](./Ground Station/README.md). If the serial port is unavailable, the interface opens without live data.
