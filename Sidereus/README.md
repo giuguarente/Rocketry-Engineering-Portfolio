@@ -4,9 +4,9 @@
 
 I designed and assembled Sidereus after flying Alpha I. During that flight, the data on my ground station lagged behind the rocket. For my next design, I wanted to process sensor readings on board, record data locally and test how the computer could respond to changes in orientation.
 
-[Hardware files](./Hardware/) · [Bench firmware](./Firmware/Sidereus_WiFi_Test/) · [Project photos](./Images/)
+[Hardware files](./Hardware/) · [Bench firmware](./Firmware/Sidereus%20WiFi_Test/) · [Project photos](./Images/)
 
-![Assembled Sidereus flight computer](./Images/Sidereus_Overview.jpg)
+![Assembled Sidereus flight computer](./Images/Sidereus%20Overview.jpg)
 
 ## Board design
 
