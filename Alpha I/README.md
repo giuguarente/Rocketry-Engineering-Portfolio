@@ -13,7 +13,7 @@ I designed, built and launched Alpha I, a one-meter model rocket, to see what I 
 I modeled the rocket in OpenRocket and ran 500 Monte Carlo simulations to estimate how much the apogee and landing position could vary. The mean simulated apogee was 142.7 m. The [simulation files](./Simulations/) and [recorded flight data](./Flight%20Data/) are stored separately.
 
 <p align="center">
-  <img src="./Monte%20Carlo/Simulation-Apogee_Altitude.pngg" width="45%">
+  <img src="./Monte%20Carlo/Simulation-Apogee_Altitude.png" width="45%">
   <img src="./Monte%20Carlo/Simulation-Landing-Dispersion.png" width="45%">
 </p>
 
