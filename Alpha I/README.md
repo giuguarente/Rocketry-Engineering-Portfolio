@@ -4,6 +4,10 @@ I designed, built and launched Alpha I, a one-meter model rocket, to see what I 
 
 [Launch and build photos](./Images/) · [Flight data](./Flight%20Data/) · [Ground station](./Ground%20Station/)
 
+<p align="center">
+  <img src="./Images/Alpha-I_LaunchPad.jpeg" width="400">
+</p>
+
 ## From simulation to flight
 
 I modeled the rocket in OpenRocket and ran 500 Monte Carlo simulations to estimate how much the apogee and landing position could vary. The mean simulated apogee was 142.7 m. The [simulation files](./Simulations/) and [recorded flight data](./Flight%20Data/) are stored separately.
