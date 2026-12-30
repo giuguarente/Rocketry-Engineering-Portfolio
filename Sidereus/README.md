@@ -7,7 +7,7 @@ I designed and assembled Sidereus after flying Alpha I. During that flight, the 
 [Hardware files](./Hardware/) · [Bench firmware](./Firmware/Sidereus_WiFi_Test.ino/) · [Project photos](./Images/)
 
 ![Assembled Sidereus flight computer]<p align="center">
-  <img src="./Images/Sidereus_Overview.jpeg" width="500">
+  <img src="./Images/Sidereus_Overview.jpeg" width="300">
 </p>
 
 ## Board design
@@ -29,7 +29,9 @@ The first time I tilted the board and saw the two-axis gimbal move in response, 
 
 I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and adjust the servo center offsets. The [firmware folder](./Firmware/) contains the Arduino bench sketch and local setup instructions.
 
-![Sidereus Wi-Fi dashboard for bench testing](./Images/Sidereus_Dashboard.jpeg)
+![Sidereus Wi-Fi dashboard for bench testing]<p align="center">
+  <img src="./Images/Sidereus_Dashboard.jpeg" width="300">
+</p>
 
 ## Hardware files
 
