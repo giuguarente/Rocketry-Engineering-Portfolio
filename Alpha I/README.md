@@ -12,6 +12,14 @@ I designed, built and launched Alpha I, a one-meter model rocket, to see what I 
 
 I modeled the rocket in OpenRocket and ran 500 Monte Carlo simulations to estimate how much the apogee and landing position could vary. The mean simulated apogee was 142.7 m. The [simulation files](./Simulations/) and [recorded flight data](./Flight%20Data/) are stored separately.
 
+<p align="left">
+  <img src="./Images/Simulation-Landing-Dispersion.png" width="400">
+</p>
+
+<p align="right">
+  <img src="./Images/Simulation-Apogee_Altitude.png" width="400">
+</p>
+
 ## Fitting the electronics
 
 I designed the avionics chassis in Autodesk Fusion. During assembly, I found that components blocked the mounting holes and that I had underestimated the space the antenna needed. I cut openings in the chassis and nose cone bulkhead to make room. On my next design, I wanted to check those clearances before fabricating the board.
