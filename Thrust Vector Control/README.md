@@ -2,7 +2,9 @@
 
 I designed and built a two-axis gimbal to explore how a model rocket could respond to a change in orientation. I tested the mechanism on the bench with my Sidereus flight computer and used MATLAB and Simulink to study how a simulated rocket responded to a brief sideways force.
 
-![Assembled two-axis gimbal](./Images/TVC_Overview.jpg)
+![Assembled two-axis gimbal]<p align="center">
+  <img src="./Images/TVC_Overview.jpeg" width="300">
+</p>
 
 [Mechanical design](./CAD/) · [MATLAB script](./Simulations/MATLAB/TVC_Simulation.m) · [Simulink model](./Simulations/Simulink/TVC_Simulation.slx) · [All simulation results](./Simulations/Results/)
 
@@ -20,7 +22,7 @@ I tilted the Sidereus board and watched the gimbal move in response to the measu
 
 | 3D-printed components | Bench test |
 | --- | --- |
-| ![Individual 3D-printed gimbal parts](./Images/TVC_Components.jpg) | ![Gimbal connected to the Sidereus flight computer during testing](./Images/TVC_Testing.jpg) |
+| ![Individual 3D-printed gimbal parts](./Images/TVC_Components.jpeg) | ![Gimbal connected to the Sidereus flight computer during testing](./Images/TVC_Testing.jpeg) |
 
 ## How the simulation works
 
