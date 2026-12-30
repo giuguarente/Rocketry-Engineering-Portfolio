@@ -6,7 +6,9 @@ I designed and assembled Sidereus after flying Alpha I. During that flight, the 
 
 [Hardware files](./Hardware/) · [Bench firmware](./Firmware/Sidereus_WiFi_Test.ino/) · [Project photos](./Images/)
 
-![Assembled Sidereus flight computer](./Images/Sidereus_Overview.jpeg)
+![Assembled Sidereus flight computer]<p align="center">
+  <img src="./Images/Sidereus_Overview.jpeg" width="500">
+</p>
 
 ## Board design
 
