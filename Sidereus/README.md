@@ -4,9 +4,9 @@
 
 I designed and assembled Sidereus after flying Alpha I. During that flight, the data on my ground station lagged behind the rocket. For my next design, I wanted to process sensor readings on board, record data locally and test how the computer could respond to changes in orientation.
 
-[Hardware files](./Hardware/) · [Bench firmware](./Firmware/Sidereus%20WiFi_Test/) · [Project photos](./Images/)
+[Hardware files](./Hardware/) · [Bench firmware](./Firmware/Sidereus_WiFi_Test.ino/) · [Project photos](./Images/)
 
-![Assembled Sidereus flight computer](./Images/Sidereus%20Overview.jpg)
+![Assembled Sidereus flight computer](./Images/Sidereus_Overview.jpeg)
 
 ## Board design
 
@@ -25,9 +25,9 @@ I designed the PCB in KiCad and had it fabricated by JLCPCB. I used the two oute
 
 The first time I tilted the board and saw the two-axis gimbal move in response, I could see the sensor readings translate into physical motion. This test demonstrated the connection between the board and the gimbal. In-flight stabilization and autonomous landing remain development goals.
 
-I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and adjust the servo center offsets. The [firmware folder](./Firmware/Sidereus_WiFi/) contains the Arduino bench sketch and local setup instructions.
+I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and adjust the servo center offsets. The [firmware folder](./Firmware/) contains the Arduino bench sketch and local setup instructions.
 
-![Sidereus Wi-Fi dashboard for bench testing](./Images/Sidereus_Dashboard.png)
+![Sidereus Wi-Fi dashboard for bench testing](./Images/Sidereus_Dashboard.jpeg)
 
 ## Hardware files
 
