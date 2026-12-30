@@ -27,7 +27,7 @@ I designed the PCB in KiCad and had it fabricated by JLCPCB. I used the two oute
 
 The first time I tilted the board and saw the two-axis gimbal move in response, I could see the sensor readings translate into physical motion. This test demonstrated the connection between the board and the gimbal. In-flight stabilization and autonomous landing remain development goals.
 
-I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and adjust the servo center offsets. The [firmware folder](./Firmware/) contains the Arduino bench sketch and local setup instructions.
+I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and adjust the servo center offsets. The [firmware folder](./Firmware/) contains the Arduino sketch used for bench testing.
 
 <p align="center">
   <img src="./Images/Sidereus_Dashboard.jpeg" width="300">
