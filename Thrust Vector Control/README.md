@@ -58,7 +58,7 @@ The replay uses the simulated position and orientation to animate the rocket alo
 2. Open [TVC_Simulation.m](./Simulations/MATLAB/TVC_Simulation.m) and run the entire script.
 3. The script builds and saves a new Simulink model in the current folder, runs the simulation and opens the results. Use **Play** or drag the slider to inspect the replay.
 
-To inspect the block diagram without regenerating it, open the [saved Simulink model](./Simulations/Simulink/TVC_Simulation.slx) directly. The exported plots are available in [Results](./Simulations/Results/) without MATLAB.
+To inspect the block diagram without regenerating it, open the [saved Simulink model](./Simulations/Simulink/) directly. The exported plots are available in [Results](./Simulations/Results/) without MATLAB.
 
 ## Credits and sources
 
