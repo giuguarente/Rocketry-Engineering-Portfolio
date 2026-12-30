@@ -29,7 +29,7 @@ The first time I tilted the board and saw the two-axis gimbal move in response, 
 
 I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and adjust the servo center offsets. The [firmware folder](./Firmware/) contains the Arduino bench sketch and local setup instructions.
 
-![Sidereus Wi-Fi dashboard for bench testing]<p align="center">
+<p align="center">
   <img src="./Images/Sidereus_Dashboard.jpeg" width="300">
 </p>
 
