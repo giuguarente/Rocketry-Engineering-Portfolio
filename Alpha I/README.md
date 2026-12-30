@@ -2,11 +2,11 @@
 
 I designed, built and launched Alpha I, a one-meter model rocket, to see what I could learn from a flight while it was still happening. I built an onboard computer to transmit sensor readings by radio and wrote a Python ground station to display them in real time.
 
-[Launch and build photos](./Images/) · [Flight data](./Flight Data/) · [Ground station](./Ground Station/)
+[Launch and build photos](./Images/) · [Flight data](./Flight%20Data/) · [Ground station](./Ground%20Station/)
 
 ## From simulation to flight
 
-I modeled the rocket in OpenRocket and ran 500 Monte Carlo simulations to estimate how much the apogee and landing position could vary. The mean simulated apogee was 142.7 m. The [simulation files](./Simulations/) and [recorded flight data](./Flight Data/) are stored separately.
+I modeled the rocket in OpenRocket and ran 500 Monte Carlo simulations to estimate how much the apogee and landing position could vary. The mean simulated apogee was 142.7 m. The [simulation files](./Simulations/) and [recorded flight data](./Flight%20Data/) are stored separately.
 
 ## Fitting the electronics
 
@@ -33,7 +33,7 @@ The firmware requests sensor updates at 10 Hz and sends packets at a nominal 20 
 | [Flight Data](./Flight%20Data/) | Records from the launch |
 | [Images](./Images/) | Photos and project visuals |
 
-To explore the interface without the receiver, follow the [ground station setup instructions](./Ground Station/README.md). If the serial port is unavailable, the interface opens without live data.
+To explore the interface without the receiver, follow the [ground station setup instructions](./Ground%20Station/README.md). If the serial port is unavailable, the interface opens without live data.
 
 ## Credits
 
