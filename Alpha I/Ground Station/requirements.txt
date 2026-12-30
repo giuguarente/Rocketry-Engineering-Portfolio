@@ -1,0 +1,6 @@
+numpy
+PyQt5
+PyQtWebEngine
+pyqtgraph
+PyOpenGL
+pyserial
