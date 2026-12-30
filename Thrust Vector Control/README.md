@@ -2,7 +2,7 @@
 
 I designed and built a two-axis gimbal to explore how a model rocket could respond to a change in orientation. I tested the mechanism on the bench with my Sidereus flight computer and used MATLAB and Simulink to study how a simulated rocket responded to a brief sideways force.
 
-![Assembled two-axis gimbal]<p align="center">
+<p align="center">
   <img src="./Images/TVC_Overview.jpeg" width="300">
 </p>
 
