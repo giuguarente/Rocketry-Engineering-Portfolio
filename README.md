@@ -2,7 +2,6 @@
 
 **Giuseppe Guarente** · Potenza, Italy
 
-I built my first rocket, Alpha I, to see what was happening during flight. Watching the telemetry arrive late on my laptop made me wonder how much of that work I could move on board. That question led me to design Sidereus, a four-layer flight computer, and build a two-axis gimbal to test how it could respond to motion.
 
 | [Alpha I](./Alpha%20I/) | [Sidereus](./Sidereus/) | [Thrust Vector Control](./Thrust%20Vector%20Control/) |
 | --- | --- | --- |
