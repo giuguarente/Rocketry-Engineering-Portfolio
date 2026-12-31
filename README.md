@@ -28,4 +28,4 @@ I modeled the gimbal in Fusion and printed the mechanical parts. On the bench, I
 
 ## Authorship and credits
 
-I developed these projects independently. Joe Barnard’s Scout E inspired the gimbal design. I used ChatGPT and Claude for troubleshooting, code review and parts of the software implementation. The individual project READMEs describe these contributions, including the AI-generated web dashboard and 3D flight visualization.
+I developed these projects independently. Joe Barnard’s Scout E inspired the gimbal design. I used ChatGPT and Claude for troubleshooting, code review and parts of the software implementation. The individual project READMEs describe these contributions.
