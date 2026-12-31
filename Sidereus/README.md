@@ -45,4 +45,4 @@ I used the Wi-Fi dashboard to view sensor readings, calibrate the sensors and ad
 
 ## Credits
 
-I designed, assembled and tested Sidereus independently. I used ChatGPT and Claude for troubleshooting, firmware review and Wi-Fi connectivity. The embedded web dashboard was generated using AI.
+I designed, assembled and tested Sidereus independently. I used ChatGPT and Claude for troubleshooting, firmware review and Wi-Fi connectivity. The embedded web dashboard graphic was generated using AI.
