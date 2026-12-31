@@ -6,7 +6,9 @@ I built my first rocket, Alpha I, to see what was happening during flight. Watch
 
 | [Alpha I](./Alpha%20I/) | [Sidereus](./Sidereus/) | [Thrust Vector Control](./Thrust%20Vector%20Control/) |
 | --- | --- | --- |
-| [![Alpha I lifting off](./Alpha%20I/Images/Alpha-I_Launch.png)](./Alpha%20I/) | [![Assembled Sidereus board](./Sidereus/Images/Sidereus_Overview.jpeg)](./Sidereus/) | [![Two-axis gimbal](./Thrust%20Vector%20Control/Images/TVC_Overview.jpeg)](./Thrust%20Vector%20Control/) |
+| [![Alpha I lifting off](./Alpha%20I/Images/Alpha-I_Launch.png)](./Alpha%20I/) | <p align="center">
+  <img src="./Images/Sidereus_Overview.jpeg" width="300">
+</p> | [![Two-axis gimbal](./Thrust%20Vector%20Control/Images/TVC_Overview.jpeg)](./Thrust%20Vector%20Control/) |
 | Built and flown | Assembled and bench-tested | Bench-tested and simulated |
 
 ## Alpha I
